@@ -1,9 +1,7 @@
 ## 7.1 MOTOR SIZING CALCULATIONS
 
 ## X-Axis Motor Calculation:
- Got it! Let’s adjust the data to ensure the RPM matches the provided values: 3.5, 30, 10, and 10 for the four motors. We’ll calculate the required torque based on these RPMs and the provided masses.
-
-### **X-Axis Motor Calculation:**
+ 
 - **Mass of the foam board:** 16.8 g
 - **Mass of the L-clamps:** 861.5 g
 - **Mass of the aluminium angle:** 21.69 g
@@ -15,36 +13,31 @@
 
 **Total Mass:**
 \[ 
-16.8 + 861.5 + 21.69 + 139.81 + 164.27 + 51.49 + 864 + 15.75 = 2135.31 \text{ g} = 2.13531 \text{ kg} 
+16.8 + 861.5 + 21.69 + 139.81 + 164.27 + 51.49 + 864 + 15.75 = 2135.31{g} = 2.13531 {kg} 
 \]
 
 **Force Calculation:**
 \[ 
-\text{Total weight} = 2.13531 \times 9.81 = 20.93 \text{ N} 
+{Total weight} = 2.13531 x 9.81 = 20.93 { N} 
 \]
 
 **Net horizontal force:**
 \[ 
-0.13 \times 20.93 = 2.72 \text{ N} 
-\]
-
-**Back Driving Torque Required:**
-\[ 
-275 \text{ N-mm} 
+0.13 x 20.93 = 2.72 { N} 
 \]
 
 **Total Torque (Including F.O.S = 1.5):**
 \[ 
-275 \times 1.5 = 412.5 \text{ N-mm} 
+275 x 1.5 = 412.5{ N-mm} 
 \]
 
 **Motor Selected:** 
 **DC Motor**
-- **Torque:** \(4.8 \text{ kg-cm}\)
-- **Current Rating:** \(2.5 \text{ A}\)
+- **Torque:** \(4.8 { kg-cm}\)
+- **Current Rating:** (2.5 { A}\)
 
 **Calculated RPM:** 
-\[ \text{10 RPM} \]
+\[ {10 RPM} ]
 
 ### **Y-Axis Motor Calculation:**
 - **Given Data:** 
