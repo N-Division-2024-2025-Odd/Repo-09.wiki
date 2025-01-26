@@ -23,6 +23,8 @@ Total weight = 2.13531 x 9.81 = 20.93 N
 **Total Torque (Including F.O.S = 1.5):**
 275 x 1.5 = 412.5 N-mm
 
+**Calculate RPM:**
+RPM Torque = 412.5/10 x 10 = 412.5 N-mm
 
 **Motor Selected:** 
 **DC Motor**
@@ -57,7 +59,7 @@ Total weight = 2.13531 x 9.81 = 20.93 N
 T = F x r = 20.93 x 0.075 = 1.57 Nm
 
 **Calculate RPM:**
-RPM Torque = \frac{412.5}{10} x 30 = 1237.5 N-mm
+RPM Torque = 412.5/10 x 30 = 1237.5 N-mm
 
 **Motor Selected:** 
 **DC Motor**
@@ -93,7 +95,7 @@ T = F x r = 20.93 x 0.025 = 0.523 Nm
 
 **Calculate RPM:**
 
-RPM Torque = \frac{412.5}{10} x 10 = 412.5 N-mm
+RPM Torque = 412.5/10 x 10 = 412.5 N-mm
 
 **Motor Selected:** 
 **DC Motor**
@@ -128,7 +130,7 @@ Total weight = 2.13531 x 9.81 = 20.93 N
 T = F x r = 20.93 x 0.1 = 2.093 Nm
 
 **Calculate RPM:**
- RPM Torque = frac{412.5}{10} x 3.5 = 144.375 N-mm
+ RPM Torque = 412.5/10 x 3.5 = 144.375 N-mm
 
 **Motor Selected:** 
 **DC Motor**
