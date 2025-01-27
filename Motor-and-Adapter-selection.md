@@ -29,9 +29,7 @@ RPM = 10
 **Motor Selected:** 
 **DC Motor**
 - **Current Rating:** 2.5  A
-
-**Calculated RPM:** 
-                     10 RPM
+THEREFORE:-THE MOTOR SELECTED IS DC MOTOR WHICH PRODUCES A TORQUE OF 12 KG-CM AND HAS CURRENT RATING OF 2.5A
 
 ## Y-Axis Motor Calculation:
  
@@ -64,8 +62,7 @@ RPM = 30
 **DC Motor**
 - **Current Rating:** 2.5 A
 
-**Calculated RPM:** 
-                      30 RPM
+THEREFORE:-THE MOTOR SELECTED IS DC MOTOR WHICH PRODUCES A TORQUE OF 4.8 KG-CM AND HAS CURRENT RATING OF 2.5A
 
 ## Z-Axis Motor Calculation:
   
@@ -98,10 +95,9 @@ RPM = 10
 **DC Motor**
 - **Current Rating:** 2.5 A
 
-**Calculated RPM:** 
-                      10 RPM
+THEREFORE:-THE MOTOR SELECTED IS DC MOTOR WHICH PRODUCES A TORQUE OF 12 KG-CM AND HAS CURRENT RATING OF 2.5A
 
-### **Motor Calculation with RPM 3.5:**
+### **Motor Calculation:**
   
 - Radius: 10 cm = 0.1 meters
 - **Mass of the foam board:** 16.8 g
@@ -131,7 +127,7 @@ T = 29 Kg-cm
 **Motor Selected:** 
 **DC Motor**
 - **Current Rating:** 2.5 A
-
+THEREFORE:-THE MOTOR SELECTED IS DC MOTOR WHICH PRODUCES A TORQUE OF 30 KG-CM AND HAS CURRENT RATING OF 2.5A
 
 ## 7.2 ADAPTER CALCULATIONS:
 ADAPTER SELECTION:
