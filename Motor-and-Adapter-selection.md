@@ -21,14 +21,13 @@ Total weight = 2.13531 x 9.81 = 20.93 N
 0.13 x 20.93 = 2.72 N
 
 **Total Torque (Including F.O.S = 1.5):**
-275 x 1.5 = 412.5 N-mm
+T = 12 kg-cm
 
 **Calculate RPM:**
-RPM Torque = 412.5/10 x 10 = 412.5 N-mm
+RPM = 10
 
 **Motor Selected:** 
 **DC Motor**
-- **Torque:** 4.8 kg-cm
 - **Current Rating:** 2.5  A
 
 **Calculated RPM:** 
@@ -56,14 +55,13 @@ Total weight = 2.13531 x 9.81 = 20.93 N
 0.13 x 20.93 = 2.72 N
 
 **Motor Torque Calculation:**
-T = F x r = 20.93 x 0.075 = 1.57 Nm
+T = 4.8 kg-cm
 
 **Calculate RPM:**
-RPM Torque = 412.5/10 x 30 = 1237.5 N-mm
+RPM = 30
 
 **Motor Selected:** 
 **DC Motor**
-- **Torque:** 4.8 kg-cm
 - **Current Rating:** 2.5 A
 
 **Calculated RPM:** 
@@ -91,15 +89,13 @@ Total weight = 2.13531 x 9.81 = 20.93 N
 0.13 x 20.93 = 2.72 N
 
 **Motor Torque Calculation:**
-T = F x r = 20.93 x 0.025 = 0.523 Nm
+T = 12 kg-cm
 
 **Calculate RPM:**
-
-RPM Torque = 412.5/10 x 10 = 412.5 N-mm
+RPM = 10
 
 **Motor Selected:** 
 **DC Motor**
-- **Torque:** 4.8 kg-cm
 - **Current Rating:** 2.5 A
 
 **Calculated RPM:** 
@@ -127,18 +123,15 @@ Total weight = 2.13531 x 9.81 = 20.93 N
 0.13 x 20.93 = 2.72 N
 
 **Motor Torque Calculation:**
-T = F x r = 20.93 x 0.1 = 2.093 Nm
+T = 29 Kg-cm 
 
 **Calculate RPM:**
- RPM Torque = 412.5/10 x 3.5 = 144.375 N-mm
+ RPM = 3.5
 
 **Motor Selected:** 
 **DC Motor**
-- **Torque:** 4.8 kg-cm
 - **Current Rating:** 2.5 A
 
-**Calculated RPM:** 
-                      3.5 
 
 ## 7.2 ADAPTER CALCULATIONS:
 ADAPTER SELECTION:
