@@ -34,7 +34,7 @@ RPM Torque = 412.5/10 x 10 = 412.5 N-mm
 **Calculated RPM:** 
                      10 RPM
 
-### **Y-Axis Motor Calculation:**
+## Y-Axis Motor Calculation:
  
 - Radius: 7.5 cm = 0.075 meters
 - **Mass of the foam board:** 16.8 g
@@ -69,7 +69,7 @@ RPM Torque = 412.5/10 x 30 = 1237.5 N-mm
 **Calculated RPM:** 
                       30 RPM
 
-### **Z-Axis Motor Calculation:**
+## Z-Axis Motor Calculation:
   
 - Radius: 2.5 cm = 0.025 meters
 - **Mass of the foam board:** 16.8 g
